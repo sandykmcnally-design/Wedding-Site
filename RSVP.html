@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wedding RSVP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Playfair Display', serif;
+        background-image: url('YOUR-BACKGROUND-IMAGE.jpg'); /* Replace with your image */
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        color: #fff;
+        text-align: center;
+    }
+
+    .overlay {
+        background: rgba(0,0,0,0.45);
+        width: 100%;
+        min-height: 100vh;
+        padding: 60px 20px;
+    }
+
+    h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 70px;
+        margin-bottom: 20px;
+        letter-spacing: 2px;
+    }
+
+    form {
+        max-width: 600px;
+        margin: 0 auto;
+        text-align: left;
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 22px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        border: none;
+        font-size: 18px;
+    }
+
+    textarea {
+        height: 120px;
+        resize: none;
+    }
+
+    button {
+        display: block;
+        width: 100%;
+        padding: 14px;
+        font-size: 22px;
+        background: #fff;
+        color: #000;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ddd;
+    }
+
+    a.back {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 12px 25px;
+        font-size: 20px;
+        text-decoration: none;
+        color: #fff;
+        border: 2px solid #fff;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    a.back:hover {
+        background: #fff;
+        color: #000;
+    }
+</style>
+</head>
+
+<body>
+<div class="overlay">
+
+    <h1>RSVP</h1>
+
+    <form action="#" method="post">
+        
+        <label for="name">Guest Name(s)</label>
+        <input type="text" id="name" name="name" placeholder="Your full name(s)" required>
+
+        <label for="attendance">Will you be attending?</label>
+        <select id="attendance" name="attendance" required>
+            <option value="">Please select</option>
+            <option value="Yes">Yes, I will be there</option>
+            <option value="No">Sorry, I cannot attend</option>
+        </select>
+
+        <label for="meal">Meal Preference</label>
+        <select id="meal" name="meal">
+            <option value="">Select a meal option</option>
+            <option value="Beef">Beef</option>
+            <option value="Chicken">Chicken</option>
+            <option value="Vegetarian">Vegetarian</option>
+            <option value="Vegan">Vegan</option>
+        </select>
+
+        <label for="message">Message for the Couple</label>
+        <textarea id="message" name="message" placeholder="Write a message..."></textarea>
+
+        <button type="submit">Submit RSVP</button>
+    </form>
+
+    <a class="back" href="index.html">Back to Main Page</a>
+
+</div>
+</body>
+</html>
